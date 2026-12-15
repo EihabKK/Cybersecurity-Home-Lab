@@ -12,7 +12,8 @@ Before building the lab, I needed a hypervisor to run my virtual machines. I cho
 
 I went to the official VirtualBox download page and grabbed the Windows installer for version 7.2.24 (`VirtualBox-7.2.24-175303-Win.exe`). I downloaded it from the official source rather than a third-party mirror to reduce the risk of a modified installer.
 
-<img width="2516" height="773" alt="image" src="https://github.com/user-attachments/assets/d8cbd46b-7e90-4e8e-a960-be16f2cc7359" />
+<img width="2516" height="1249" alt="image" src="https://github.com/user-attachments/assets/79f7934d-0116-423c-9313-d90763c9b806" />
+
 
 **2. Locating the official checksums**
 
