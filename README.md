@@ -12,17 +12,17 @@ Before building the lab, I needed a hypervisor to run my virtual machines. I cho
 
 I went to the official VirtualBox download page and grabbed the Windows installer for version 7.2.24 (`VirtualBox-7.2.24-175303-Win.exe`). I downloaded it from the official source rather than a third-party mirror to reduce the risk of a modified installer.
 
-![VirtualBox download page](screenshots/01-virtualbox-download-page.png)
+![VirtualBox download page](1797331025565_image.png)
 
 **2. Locating the official checksums**
 
 Further down the page, Oracle publishes SHA256 and MD5 checksums for every release file. I opened the **SHA256 checksums** link, since SHA256 is the stronger algorithm. MD5 is considered broken for integrity guarantees.
 
-![VirtualBox file checksums section](screenshots/02-virtualbox-checksums-section.png)
+![VirtualBox file checksums section](1797331051616_image.png)
 
 The page lists the expected hash for every package. The one I need is next to `VirtualBox-7.2.24-175303-Win.exe`.
 
-![Published SHA256 checksum list](screenshots/03-virtualbox-sha256-list.png)
+![Published SHA256 checksum list](1797331067487_image.png)
 
 **3. Hashing my downloaded file**
 
@@ -32,13 +32,13 @@ In PowerShell, I navigated to my Downloads folder and generated the SHA256 hash 
 Get-FileHash .\VirtualBox-7.2.24-175303-Win.exe
 ```
 
-![Get-FileHash output in PowerShell](screenshots/04-powershell-get-filehash.png)
+![Get-FileHash output in PowerShell](1797331095094_image.png)
 
 **4. Comparing the hashes**
 
 I copied the tail end of my computed hash into the browser's find tool on the checksum page. It returned exactly one match (1/1), highlighting the line for the Windows installer.
 
-![Hash match highlighted in the checksum list](screenshots/05-hash-match-verified.png)
+![Hash match highlighted in the checksum list](1797331139724_image.png)
 
 ### Results
 
