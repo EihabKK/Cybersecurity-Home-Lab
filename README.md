@@ -23,7 +23,7 @@ Further down the page, Oracle publishes SHA256 and MD5 checksums for every relea
 
 The page lists the expected hash for every package. The one I need is next to `VirtualBox-7.2.24-175303-Win.exe`.
 
-![Published SHA256 checksum list](1797331067487_image.png)
+<img width="2513" height="1359" alt="image" src="https://github.com/user-attachments/assets/ef574d83-ad11-431d-bf65-d161f30377fd" />
 
 **3. Hashing my downloaded file**
 
