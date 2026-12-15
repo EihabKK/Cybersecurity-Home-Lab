@@ -39,7 +39,7 @@ Get-FileHash .\VirtualBox-7.2.24-175303-Win.exe
 
 I copied the tail end of my computed hash into the browser's find tool on the checksum page. It returned exactly one match (1/1), highlighting the line for the Windows installer.
 
-![Hash match highlighted in the checksum list](1797331139724_image.png)
+<img width="2516" height="773" alt="image" src="https://github.com/user-attachments/assets/ec08b165-57ef-4664-a335-7e792c0b24f6" />
 
 ### Results
 
