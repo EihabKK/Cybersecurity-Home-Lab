@@ -33,7 +33,7 @@ In PowerShell, I navigated to my Downloads folder and generated the SHA256 hash 
 Get-FileHash .\VirtualBox-7.2.24-175303-Win.exe
 ```
 
-![Get-FileHash output in PowerShell](1797331095094_image.png)
+<img width="1331" height="476" alt="image" src="https://github.com/user-attachments/assets/da29f18e-2af3-4d0d-87a2-f7b83d10f5ec" />
 
 **4. Comparing the hashes**
 
