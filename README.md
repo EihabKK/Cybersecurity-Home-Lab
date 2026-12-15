@@ -19,7 +19,7 @@ I went to the official VirtualBox download page and grabbed the Windows installe
 
 Further down the page, Oracle publishes SHA256 and MD5 checksums for every release file. I opened the **SHA256 checksums** link, since SHA256 is the stronger algorithm. MD5 is considered broken for integrity guarantees.
 
-![VirtualBox file checksums section](1797331051616_image.png)
+<img width="2516" height="1249" alt="image" src="https://github.com/user-attachments/assets/9d1a4c9d-40b0-4058-9bde-998e175480d7" />
 
 The page lists the expected hash for every package. The one I need is next to `VirtualBox-7.2.24-175303-Win.exe`.
 
