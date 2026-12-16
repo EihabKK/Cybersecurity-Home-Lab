@@ -1,6 +1,6 @@
 # Chapter 1: Homelab Setup
 
-[← Back to README](../README.md)
+[← Back to README](README.md)
 
 This chapter covers everything I needed to get the lab running: the hypervisor, a Windows 10 target machine, and a Kali Linux attacker machine.
 
