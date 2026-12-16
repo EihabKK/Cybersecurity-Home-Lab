@@ -1,56 +1,58 @@
-# Cybersecurity-Home-Lab
-Documenting my journey building a cybersecurity home lab step-by-step from scratch.
+# Cybersecurity Homelab
 
-## Downloading and Verifying VirtualBox
+A hands-on virtual lab where I build, attack, and defend my own machines. I'm documenting every step as I go, including the setup, the mistakes, and what I learn along the way.
 
-### Objective
-Before building the lab, I needed a hypervisor to run my virtual machines. I chose Oracle VirtualBox and wanted to verify the installer's integrity before running it, so I know the file wasn't corrupted or tampered with during download.
+## Overview
 
-### Steps
+I built this lab to get practical experience with the tools and workflows used in real security work. It runs entirely on my own computer using virtual machines, so I can safely practice offensive and defensive techniques without touching any real systems.
 
-**1. Downloading VirtualBox**
+The lab is built in stages. I start with the foundation (hypervisor and VMs) and add networking, logging, and attack simulation on top of it.
 
-I went to the official VirtualBox download page and grabbed the Windows installer for version 7.2.24 (`VirtualBox-7.2.24-175303-Win.exe`). I downloaded it from the official source rather than a third-party mirror to reduce the risk of a modified installer.
+## Lab Goals
 
-<img width="2516" height="1249" alt="image" src="https://github.com/user-attachments/assets/79f7934d-0116-423c-9313-d90763c9b806" />
+- Build an isolated environment where I can safely run attacks against machines I own
+- Practice offensive techniques from an attacker's perspective using Kali Linux
+- Collect and analyze logs to see what attacks look like from the defender's side
+- Document everything clearly enough that someone else could rebuild the lab
 
+## Lab Architecture
 
-**2. Locating the official checksums**
+| Machine | Role | OS | Resources |
+|---|---|---|---|
+| Host | Runs the lab | Windows | [YOUR CPU / RAM] |
+| HomeLab | Target machine | Windows 10 (64-bit) | 4 GB RAM, 50 GB disk |
+| Kali Linux | Attacker machine | Kali Linux 2026.3 | 2 GB RAM, 2 CPUs, 80 GB disk |
 
-Further down the page, Oracle publishes SHA256 and MD5 checksums for every release file. I opened the **SHA256 checksums** link, since SHA256 is the stronger algorithm. MD5 is considered broken for integrity guarantees.
+Both VMs run in Oracle VirtualBox. Network design is covered in a later chapter.
 
-<img width="2534" height="1078" alt="image" src="https://github.com/user-attachments/assets/5c271f1f-8616-4f72-b243-b7e81ac91b24" />
+## Tools Used
 
-The page lists the expected hash for every package. The one I need is next to `VirtualBox-7.2.24-175303-Win.exe`.
-
-<img width="2513" height="1359" alt="image" src="https://github.com/user-attachments/assets/ef574d83-ad11-431d-bf65-d161f30377fd" />
-
-**3. Hashing my downloaded file**
-
-In PowerShell, I navigated to my Downloads folder and generated the SHA256 hash of the installer with `Get-FileHash`:
-
-```powershell
-Get-FileHash .\VirtualBox-7.2.24-175303-Win.exe
-```
-
-<img width="1331" height="476" alt="image" src="https://github.com/user-attachments/assets/da29f18e-2af3-4d0d-87a2-f7b83d10f5ec" />
-
-**4. Comparing the hashes**
-
-I copied the tail end of my computed hash into the browser's find tool on the checksum page. It returned exactly one match (1/1), highlighting the line for the Windows installer.
-
-<img width="2516" height="773" alt="image" src="https://github.com/user-attachments/assets/ec08b165-57ef-4664-a335-7e792c0b24f6" />
-
-### Results
-
-| Source | SHA256 |
+| Tool | Purpose |
 |---|---|
-| Oracle published checksum | `689ce8e01977ebbc083ff2b7ba330f827d96e4a2d571738ef7882edf2a454bb5` |
-| My downloaded file | `689CE8E01977EBBC083FF2B7BA330F827D96E4A2D571738EF7882EDF2A454BB5` |
+| Oracle VirtualBox 7.2.24 | Hypervisor |
+| Windows 10 22H2 | Target machine |
+| Kali Linux 2026.3 | Penetration testing platform |
+| PowerShell (`Get-FileHash`) | Verifying download integrity |
 
-The hashes match (PowerShell outputs uppercase, Oracle lists lowercase, but the values are identical). The installer is intact and unmodified, so it was safe to install.
+## Skills Demonstrated
 
-### Key Takeaways
-- Verifying file hashes is a basic but important habit for supply chain security, especially for software that will run with elevated privileges.
-- A checksum from the same website as the download protects against corruption and a tampered mirror or download path. It does not protect against a compromised vendor site. Where available, a GPG signature adds stronger assurance.
-- Searching for a partial hash is a quick check, but comparing the full string (or using PowerShell's `-eq` operator) is more rigorous.
+- Virtualization and VM resource planning
+- Verifying software integrity with SHA256 checksums
+- Deploying and configuring attacker and target machines
+- Technical documentation
+
+## Chapters
+
+| # | Chapter | Description |
+|---|---|---|
+| 1 | [Homelab Setup](docs/01-homelab-setup.md) | Installing VirtualBox, verifying the download, and building the Windows 10 and Kali Linux VMs |
+
+More chapters will be added as the lab grows.
+
+## Status
+
+🚧 In progress. This repo is updated as I build.
+
+## Disclaimer
+
+Everything here is done in an isolated lab on machines I own. Don't use these techniques against systems you don't have permission to test.
