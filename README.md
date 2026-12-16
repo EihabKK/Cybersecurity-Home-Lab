@@ -45,7 +45,7 @@ Both VMs run in Oracle VirtualBox. Network design is covered in a later chapter.
 
 | # | Chapter | Description |
 |---|---|---|
-| 1 | [Homelab Setup](docs/01-homelab-setup.md) | Installing VirtualBox, verifying the download, and building the Windows 10 and Kali Linux VMs |
+| 1 | [Homelab Setup](01-homelab-setup.md) | Installing VirtualBox, verifying the download, and building the Windows 10 and Kali Linux VMs |
 
 More chapters will be added as the lab grows.
 
