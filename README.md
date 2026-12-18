@@ -6,13 +6,12 @@ A hands-on virtual lab where I build, attack, and defend my own machines. I'm do
 
 I built this lab to get practical experience with the tools and workflows used in real security work. It runs entirely on my own computer using virtual machines, so I can safely practice offensive and defensive techniques without touching any real systems.
 
-The lab is built in stages. I start with the foundation (hypervisor and VMs) and add networking, logging, and attack simulation on top of it.
+The lab is built in three stages: setting up the hypervisor and VMs, configuring an isolated internal network, and running a full attack simulation from reconnaissance to post-exploitation.
 
 ## Lab Goals
 
 - Build an isolated environment where I can safely run attacks against machines I own
 - Practice offensive techniques from an attacker's perspective using Kali Linux
-- Collect and analyze logs to see what attacks look like from the defender's side
 - Document everything clearly enough that someone else could rebuild the lab
 
 ## Lab Architecture
@@ -36,22 +35,20 @@ Both VMs run in Oracle VirtualBox. Network design is covered in a later chapter.
 
 ## Skills Demonstrated
 
-- Virtualization and VM resource planning
-- Verifying software integrity with SHA256 checksums
-- Deploying and configuring attacker and target machines
-- Technical documentation
+- **Virtualization & Lab Design:** Building and isolating multi-VM test environments safely
+- **Network Segmentation:** Designing private internal networks and managing static IP addressing
+- **Reconnaissance & Enumeration:** Identifying live hosts, open ports, and exposed services
+- **Offensive Security Fundamentals:** Simulating payload delivery, reverse shell access, and basic host enumeration
+- **Verification & Troubleshooting:** Validating network connectivity and active sessions from both attacker and target sides
+- **Technical Documentation:** Writing clear, reproducible walkthroughs with honest notes on lab limitations  
 
 ## Chapters
 
 | # | Chapter | Description |
-|---|---|---|
+| --- | --- | --- |
 | 1 | [Homelab Setup](01-homelab-setup.md) | Installing VirtualBox, verifying the download, and building the Windows 10 and Kali Linux VMs |
-
-More chapters will be added as the lab grows.
-
-## Status
-
-🚧 In progress. This repo is updated as I build.
+| 2 | [Network Configuration](02-Network%20Configuration.md) | Comparing VirtualBox network modes and isolating Kali and Windows 10 on a static Internal Network (`labtest`) |
+| 3 | [Simulating an Attack](03-Simulating%20an%20Attack.md) | Running a full attack chain from Nmap reconnaissance to payload delivery, exploitation, and post-exploitation |
 
 ## Disclaimer
 
