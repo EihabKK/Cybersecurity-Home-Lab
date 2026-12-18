@@ -141,12 +141,11 @@ I started the VM and Kali booted to its desktop.
 <img width="1261" height="934" alt="image" src="https://github.com/user-attachments/assets/5f60d0f8-2419-4317-be83-49774c7dbe17" />
 
 ### Results
-Both machines are now built. VirtualBox Manager shows HomeLab (Windows 10) and the Kali VM side by side, and both boot successfully.
+Both machines are now built and started successfully.
 
 ### Notes
 - Both VMs are on the default **NAT** adapter, which gives them internet access but keeps them from reaching each other. I'll change this in the networking chapter so Kali can reach the Windows machine.
 - Windows 10 reached end of support in October 2025, so it no longer gets security updates. That makes it a realistic target, but it also means the VM should stay isolated from my real network.
-- The pre-built Kali image ships with default credentials. I'll change them before exposing the VM to any network.
 
 ---
 
