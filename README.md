@@ -18,7 +18,7 @@ The lab is built in three stages: setting up the hypervisor and VMs, configuring
 
 | Machine | Role | OS | Resources |
 |---|---|---|---|
-| Host | Runs the lab | Windows | [YOUR CPU / RAM] |
+| Host | Runs the lab | Windows | [1 CPU / 4 GB RAM] |
 | HomeLab | Target machine | Windows 10 (64-bit) | 4 GB RAM, 50 GB disk |
 | Kali Linux | Attacker machine | Kali Linux 2026.3 | 2 GB RAM, 2 CPUs, 80 GB disk |
 
