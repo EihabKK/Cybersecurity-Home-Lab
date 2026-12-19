@@ -1,6 +1,6 @@
 # Chapter 3: Simulating an Attack — Recon to Post-Exploitation
 
-[← Previous: Network Configuration](02-network-configuration.md) | [Back to README](https://github.com/EihabKK/Cybersecurity-Home-Lab/blob/main/README.md)
+[← Previous: Network Configuration](https://github.com/EihabKK/Cybersecurity-Home-Lab/blob/main/02-Network%20Configuration.md) | [Back to README](https://github.com/EihabKK/Cybersecurity-Home-Lab/blob/main/README.md)
 
 With the lab networked and isolated, I ran a full attack from Kali against the Windows target: scanning it, building a disguised payload, delivering it, and getting a working shell.
 
