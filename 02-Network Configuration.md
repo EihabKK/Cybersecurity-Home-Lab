@@ -1,6 +1,6 @@
 # Chapter 2: Network Configuration
 
-[← Previous: Homelab Setup](01-homelab-setup.md) | [Back to README](../README.md)
+[← Previous: Homelab Setup](01-homelab-setup.md) | [Back to README](https://github.com/EihabKK/Cybersecurity-Home-Lab/blob/main/README.md)
 
 Both of my VMs started on the default NAT adapter. That works for general use, but it keeps the machines from talking to each other and isn't safe for malware testing. In this chapter I compare VirtualBox's network modes, pick the right one for my lab, and connect Kali and Windows 10 on an isolated network.
 
