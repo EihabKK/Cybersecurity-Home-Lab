@@ -149,4 +149,4 @@ Both machines are now built and started successfully.
 
 ---
 
-[Next chapter →](#)
+[Next chapter →](https://github.com/EihabKK/Cybersecurity-Home-Lab/blob/main/02-Network%20Configuration.md)
