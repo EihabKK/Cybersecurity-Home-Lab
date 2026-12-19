@@ -138,4 +138,4 @@ The two VMs now communicate on their own private network, and neither can reach 
 
 ---
 
-[Next chapter →](#)
+[Next chapter →](https://github.com/EihabKK/Cybersecurity-Home-Lab/blob/main/03-Simulating%20an%20Attack.md)
